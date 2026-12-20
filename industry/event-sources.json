@@ -1,0 +1,82 @@
+{
+  "sources": [
+    {
+      "id": "rss-ifanr",
+      "name": "爱范儿",
+      "kind": "rss",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 60,
+      "config": {
+        "feedUrl": "https://www.ifanr.com/feed",
+        "_aihot": {
+          "initialBackfillLimit": 2
+        }
+      }
+    },
+    {
+      "id": "rss-techmeme",
+      "name": "Techmeme",
+      "kind": "rss",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 60,
+      "config": {
+        "feedUrl": "https://www.techmeme.com/feed.xml",
+        "_aihot": {
+          "initialBackfillLimit": 2
+        }
+      }
+    },
+    {
+      "id": "x-dotey",
+      "name": "X：宝玉 (@dotey)",
+      "kind": "x_search",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 60,
+      "config": {
+        "query": "from:dotey -filter:replies",
+        "searchType": "Latest"
+      }
+    },
+    {
+      "id": "rss-ithome",
+      "name": "IT之家",
+      "kind": "rss",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 60,
+      "config": {
+        "feedUrl": "https://www.ithome.com/rss/",
+        "_aihot": {
+          "initialBackfillLimit": 2
+        }
+      }
+    },
+    {
+      "id": "rss-oschina",
+      "name": "开源中国",
+      "kind": "rss",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 60,
+      "config": {
+        "feedUrl": "https://www.oschina.net/news/rss",
+        "_aihot": {
+          "initialBackfillLimit": 2
+        }
+      }
+    }
+  ]
+}

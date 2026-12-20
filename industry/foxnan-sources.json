@@ -1,0 +1,846 @@
+{
+  "sources": [
+    {
+      "id": "mp-jiqizhixin",
+      "name": "机器之心",
+      "kind": "mp_account",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 240,
+      "config": {
+        "ghid": "gh_dbc0a5474692",
+        "nickname": "机器之心"
+      }
+    },
+    {
+      "id": "mp-xinzhiyuan",
+      "name": "新智元",
+      "kind": "mp_account",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 240,
+      "config": {
+        "ghid": "gh_108f2a2a27f4",
+        "nickname": "新智元"
+      }
+    },
+    {
+      "id": "rss-oschina",
+      "name": "开源中国",
+      "kind": "rss",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 120,
+      "config": {
+        "feedUrl": "https://www.oschina.net/news/rss",
+        "_aihot": {
+          "initialBackfillLimit": 2
+        }
+      }
+    },
+    {
+      "id": "rss-leiphone",
+      "name": "雷锋网",
+      "kind": "rss",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 120,
+      "config": {
+        "feedUrl": "https://www.leiphone.com/feed",
+        "_aihot": {
+          "initialBackfillLimit": 2
+        }
+      }
+    },
+    {
+      "id": "rss-sspai",
+      "name": "少数派",
+      "kind": "rss",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 120,
+      "config": {
+        "feedUrl": "https://sspai.com/feed",
+        "_aihot": {
+          "initialBackfillLimit": 2
+        }
+      }
+    },
+    {
+      "id": "rss-tmtpost",
+      "name": "钛媒体",
+      "kind": "rss",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 120,
+      "config": {
+        "feedUrl": "https://www.tmtpost.com/rss.xml",
+        "_aihot": {
+          "initialBackfillLimit": 2
+        }
+      }
+    },
+    {
+      "id": "rss-apple-newsroom",
+      "name": "Apple Newsroom",
+      "kind": "rss",
+      "tier": "T1",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 120,
+      "config": {
+        "feedUrl": "https://www.apple.com/newsroom/rss-feed.rss",
+        "_aihot": {
+          "initialBackfillLimit": 2
+        }
+      }
+    },
+    {
+      "id": "rss-aws-news-all",
+      "name": "AWS News Blog",
+      "kind": "rss",
+      "tier": "T1",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 120,
+      "config": {
+        "feedUrl": "https://aws.amazon.com/blogs/aws/feed/",
+        "_aihot": {
+          "initialBackfillLimit": 2
+        }
+      }
+    },
+    {
+      "id": "rss-meta-engineering",
+      "name": "Meta Engineering",
+      "kind": "rss",
+      "tier": "T1",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 120,
+      "config": {
+        "feedUrl": "https://engineering.fb.com/feed/",
+        "_aihot": {
+          "initialBackfillLimit": 2
+        }
+      }
+    },
+    {
+      "id": "rss-microsoft-blog",
+      "name": "Microsoft Blog",
+      "kind": "rss",
+      "tier": "T1",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 120,
+      "config": {
+        "feedUrl": "https://blogs.microsoft.com/feed/",
+        "_aihot": {
+          "initialBackfillLimit": 2
+        }
+      }
+    },
+    {
+      "id": "x-baidu-inc",
+      "name": "百度 Baidu (X)",
+      "kind": "x_search",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 120,
+      "config": {
+        "query": "from:Baidu_Inc -filter:replies",
+        "searchType": "Latest"
+      }
+    },
+    {
+      "id": "x-dongxi-nlp",
+      "name": "东锡 NLP",
+      "kind": "x_search",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 120,
+      "config": {
+        "query": "from:dongxi_nlp -filter:replies",
+        "searchType": "Latest"
+      }
+    },
+    {
+      "id": "x-op7418",
+      "name": "歸藏",
+      "kind": "x_search",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 120,
+      "config": {
+        "query": "from:op7418 -filter:replies",
+        "searchType": "Latest"
+      }
+    },
+    {
+      "id": "x-kling-ai",
+      "name": "快手可灵 Kling AI (X)",
+      "kind": "x_search",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 120,
+      "config": {
+        "query": "from:Kling_ai -filter:replies",
+        "searchType": "Latest"
+      }
+    },
+    {
+      "id": "x-sensetime-ai",
+      "name": "商汤 SenseTime (X)",
+      "kind": "x_search",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 120,
+      "config": {
+        "query": "from:SenseTime_AI -filter:replies",
+        "searchType": "Latest"
+      }
+    },
+    {
+      "id": "x-tencenthunyuan",
+      "name": "腾讯混元 Tencent Hy (X)",
+      "kind": "x_search",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 120,
+      "config": {
+        "query": "from:TencentHunyuan -filter:replies",
+        "searchType": "Latest"
+      }
+    },
+    {
+      "id": "x-xiaomimimo",
+      "name": "小米 MiMo (X)",
+      "kind": "x_search",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 120,
+      "config": {
+        "query": "from:XiaomiMiMo -filter:replies",
+        "searchType": "Latest"
+      }
+    },
+    {
+      "id": "x-xiaomi",
+      "name": "小米 Xiaomi (X)",
+      "kind": "x_search",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 120,
+      "config": {
+        "query": "from:Xiaomi -filter:replies",
+        "searchType": "Latest"
+      }
+    },
+    {
+      "id": "x-xiaomiauto",
+      "name": "小米汽车 (X)",
+      "kind": "x_search",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 120,
+      "config": {
+        "query": "from:xiaomiauto_ -filter:replies",
+        "searchType": "Latest"
+      }
+    },
+    {
+      "id": "x-aiatmeta",
+      "name": "AI at Meta (X)",
+      "kind": "x_search",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 120,
+      "config": {
+        "query": "from:AIatMeta -filter:replies",
+        "searchType": "Latest"
+      }
+    },
+    {
+      "id": "x-testingcatalog",
+      "name": "AI News | TestingCatalog",
+      "kind": "x_search",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 120,
+      "config": {
+        "query": "from:testingcatalog -filter:replies",
+        "searchType": "Latest"
+      }
+    },
+    {
+      "id": "x-akhaliq",
+      "name": "AK (X)",
+      "kind": "x_search",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 120,
+      "config": {
+        "query": "from:_akhaliq -filter:replies",
+        "searchType": "Latest"
+      }
+    },
+    {
+      "id": "x-alexalbert",
+      "name": "Alex Albert",
+      "kind": "x_search",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 120,
+      "config": {
+        "query": "from:alexalbert__ -filter:replies",
+        "searchType": "Latest"
+      }
+    },
+    {
+      "id": "x-karpathy",
+      "name": "Andrej Karpathy (X)",
+      "kind": "x_search",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 120,
+      "config": {
+        "query": "from:karpathy -filter:replies",
+        "searchType": "Latest"
+      }
+    },
+    {
+      "id": "x-andrewcurran",
+      "name": "Andrew Curran",
+      "kind": "x_search",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 120,
+      "config": {
+        "query": "from:AndrewCurran_ -filter:replies",
+        "searchType": "Latest"
+      }
+    },
+    {
+      "id": "x-andrewyng",
+      "name": "Andrew Ng",
+      "kind": "x_search",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 120,
+      "config": {
+        "query": "from:AndrewYNg -filter:replies",
+        "searchType": "Latest"
+      }
+    },
+    {
+      "id": "x-arankomatsuzaki",
+      "name": "Aran Komatsuzaki (X)",
+      "kind": "x_search",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 120,
+      "config": {
+        "query": "from:arankomatsuzaki -filter:replies",
+        "searchType": "Latest"
+      }
+    },
+    {
+      "id": "x-demishassabis",
+      "name": "Demis Hassabis",
+      "kind": "x_search",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 120,
+      "config": {
+        "query": "from:demishassabis -filter:replies",
+        "searchType": "Latest"
+      }
+    },
+    {
+      "id": "x-elonmusk",
+      "name": "Elon Musk",
+      "kind": "x_search",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 120,
+      "config": {
+        "query": "from:elonmusk -filter:replies",
+        "searchType": "Latest"
+      }
+    },
+    {
+      "id": "x-omarsar0",
+      "name": "elvis (X)",
+      "kind": "x_search",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 120,
+      "config": {
+        "query": "from:omarsar0 -filter:replies",
+        "searchType": "Latest"
+      }
+    },
+    {
+      "id": "x-emostaque",
+      "name": "Emad Mostaque (X)",
+      "kind": "x_search",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 120,
+      "config": {
+        "query": "from:EMostaque -filter:replies",
+        "searchType": "Latest"
+      }
+    },
+    {
+      "id": "x-emollick",
+      "name": "Ethan Mollick",
+      "kind": "x_search",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 120,
+      "config": {
+        "query": "from:emollick -filter:replies",
+        "searchType": "Latest"
+      }
+    },
+    {
+      "id": "x-googleai",
+      "name": "Google AI (X)",
+      "kind": "x_search",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 120,
+      "config": {
+        "query": "from:GoogleAI -filter:replies",
+        "searchType": "Latest"
+      }
+    },
+    {
+      "id": "x-ilyasut",
+      "name": "Ilya Sutskever",
+      "kind": "x_search",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 120,
+      "config": {
+        "query": "from:ilyasut -filter:replies",
+        "searchType": "Latest"
+      }
+    },
+    {
+      "id": "x-drjimfan",
+      "name": "Jim Fan",
+      "kind": "x_search",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 120,
+      "config": {
+        "query": "from:DrJimFan -filter:replies",
+        "searchType": "Latest"
+      }
+    },
+    {
+      "id": "x-kimi-moonshot",
+      "name": "Kimi 月之暗面 (X)",
+      "kind": "x_search",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 120,
+      "config": {
+        "query": "from:Kimi_Moonshot -filter:replies",
+        "searchType": "Latest"
+      }
+    },
+    {
+      "id": "x-scaling01",
+      "name": "Lisan al Gaib (X)",
+      "kind": "x_search",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 120,
+      "config": {
+        "query": "from:scaling01 -filter:replies",
+        "searchType": "Latest"
+      }
+    },
+    {
+      "id": "x-shao-meng",
+      "name": "meng shao",
+      "kind": "x_search",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 120,
+      "config": {
+        "query": "from:shao__meng -filter:replies",
+        "searchType": "Latest"
+      }
+    },
+    {
+      "id": "x-minimax-ai",
+      "name": "MiniMax (X)",
+      "kind": "x_search",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 120,
+      "config": {
+        "query": "from:MiniMax_AI -filter:replies",
+        "searchType": "Latest"
+      }
+    },
+    {
+      "id": "x-miramurati",
+      "name": "Mira Murati (X)",
+      "kind": "x_search",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 120,
+      "config": {
+        "query": "from:miramurati -filter:replies",
+        "searchType": "Latest"
+      }
+    },
+    {
+      "id": "x-nvidia",
+      "name": "NVIDIA (X)",
+      "kind": "x_search",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 120,
+      "config": {
+        "query": "from:nvidia -filter:replies",
+        "searchType": "Latest"
+      }
+    },
+    {
+      "id": "x-openclaw",
+      "name": "OpenClaw (X)",
+      "kind": "x_search",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 120,
+      "config": {
+        "query": "from:openclaw -filter:replies",
+        "searchType": "Latest"
+      }
+    },
+    {
+      "id": "x-openrouter",
+      "name": "OpenRouter (X)",
+      "kind": "x_search",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 120,
+      "config": {
+        "query": "from:OpenRouter -filter:replies",
+        "searchType": "Latest"
+      }
+    },
+    {
+      "id": "x-oran-ge",
+      "name": "Orange AI",
+      "kind": "x_search",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 120,
+      "config": {
+        "query": "from:oran_ge -filter:replies",
+        "searchType": "Latest"
+      }
+    },
+    {
+      "id": "x-alibaba-qwen",
+      "name": "Qwen (X)",
+      "kind": "x_search",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 120,
+      "config": {
+        "query": "from:Alibaba_Qwen -filter:replies",
+        "searchType": "Latest"
+      }
+    },
+    {
+      "id": "x-goodside",
+      "name": "Riley Goodside",
+      "kind": "x_search",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 120,
+      "config": {
+        "query": "from:goodside -filter:replies",
+        "searchType": "Latest"
+      }
+    },
+    {
+      "id": "x-rohanpaul-ai",
+      "name": "Rohan Paul (X)",
+      "kind": "x_search",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 120,
+      "config": {
+        "query": "from:rohanpaul_ai -filter:replies",
+        "searchType": "Latest"
+      }
+    },
+    {
+      "id": "x-saitowu",
+      "name": "Saito",
+      "kind": "x_search",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 120,
+      "config": {
+        "query": "from:SaitoWu -filter:replies",
+        "searchType": "Latest"
+      }
+    },
+    {
+      "id": "x-sama",
+      "name": "Sam Altman (X)",
+      "kind": "x_search",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 120,
+      "config": {
+        "query": "from:sama -filter:replies",
+        "searchType": "Latest"
+      }
+    },
+    {
+      "id": "x-rasbt",
+      "name": "Sebastian Raschka",
+      "kind": "x_search",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 120,
+      "config": {
+        "query": "from:rasbt -filter:replies",
+        "searchType": "Latest"
+      }
+    },
+    {
+      "id": "x-simonw",
+      "name": "Simon Willison",
+      "kind": "x_search",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 120,
+      "config": {
+        "query": "from:simonw -filter:replies",
+        "searchType": "Latest"
+      }
+    },
+    {
+      "id": "x-swyx",
+      "name": "swyx",
+      "kind": "x_search",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 120,
+      "config": {
+        "query": "from:swyx -filter:replies",
+        "searchType": "Latest"
+      }
+    },
+    {
+      "id": "x-trae-ai",
+      "name": "TRAE 字节 (X)",
+      "kind": "x_search",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 120,
+      "config": {
+        "query": "from:Trae_ai -filter:replies",
+        "searchType": "Latest"
+      }
+    },
+    {
+      "id": "x-theturingpost",
+      "name": "Turing Post (X)",
+      "kind": "x_search",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 120,
+      "config": {
+        "query": "from:TheTuringPost -filter:replies",
+        "searchType": "Latest"
+      }
+    },
+    {
+      "id": "x-reach-vb",
+      "name": "Vaibhav Srivastav",
+      "kind": "x_search",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 120,
+      "config": {
+        "query": "from:reach_vb -filter:replies",
+        "searchType": "Latest"
+      }
+    },
+    {
+      "id": "x-wiz-io",
+      "name": "Wiz Research (X)",
+      "kind": "x_search",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 120,
+      "config": {
+        "query": "from:wiz_io -filter:replies",
+        "searchType": "Latest"
+      }
+    },
+    {
+      "id": "x-xai",
+      "name": "xAI (X)",
+      "kind": "x_search",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 120,
+      "config": {
+        "query": "from:xai -filter:replies",
+        "searchType": "Latest"
+      }
+    },
+    {
+      "id": "x-ylecun",
+      "name": "Yann LeCun",
+      "kind": "x_search",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 120,
+      "config": {
+        "query": "from:ylecun -filter:replies",
+        "searchType": "Latest"
+      }
+    },
+    {
+      "id": "x-zai-org",
+      "name": "Z.ai 智谱 GLM (X)",
+      "kind": "x_search",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 120,
+      "config": {
+        "query": "from:Zai_org -filter:replies",
+        "searchType": "Latest"
+      }
+    }
+  ]
+}

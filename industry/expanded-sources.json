@@ -1,0 +1,1708 @@
+{
+  "sources": [
+    {
+      "id": "rss-ollama-blog",
+      "name": "Ollama 官方博客",
+      "kind": "rss",
+      "tier": "T1",
+      "interval_minutes": 120,
+      "tags": [
+        "扩展信源",
+        "官方博客"
+      ],
+      "config": {
+        "feedUrl": "https://ollama.com/blog/rss.xml",
+        "allowUrlPrefixes": [
+          "https://ollama.com/blog/"
+        ],
+        "publisherRole": "organization",
+        "publisherUrlPrefixes": [
+          "https://ollama.com/blog/"
+        ],
+        "publisherRequiresDiscovery": true,
+        "_aihot": {
+          "initialBackfillLimit": 2
+        }
+      }
+    },
+    {
+      "id": "rss-pytorch-blog",
+      "name": "PyTorch 官方博客",
+      "kind": "rss",
+      "tier": "T1",
+      "interval_minutes": 120,
+      "tags": [
+        "扩展信源",
+        "官方博客"
+      ],
+      "config": {
+        "feedUrl": "https://pytorch.org/blog/feed/",
+        "allowUrlPrefixes": [
+          "https://pytorch.org/blog/"
+        ],
+        "publisherRole": "organization",
+        "publisherUrlPrefixes": [
+          "https://pytorch.org/blog/"
+        ],
+        "publisherRequiresDiscovery": true,
+        "_aihot": {
+          "initialBackfillLimit": 2
+        }
+      }
+    },
+    {
+      "id": "rss-google-ai-blog",
+      "name": "Google AI 产品博客",
+      "kind": "rss",
+      "tier": "T1",
+      "interval_minutes": 120,
+      "tags": [
+        "扩展信源",
+        "官方博客"
+      ],
+      "config": {
+        "feedUrl": "https://blog.google/technology/ai/rss/",
+        "allowUrlPrefixes": [
+          "https://blog.google/"
+        ],
+        "publisherRole": "organization",
+        "publisherUrlPrefixes": [
+          "https://blog.google/"
+        ],
+        "publisherRequiresDiscovery": true,
+        "_aihot": {
+          "initialBackfillLimit": 2
+        }
+      }
+    },
+    {
+      "id": "rss-ms-foundry",
+      "name": "Microsoft Foundry 开发者博客",
+      "kind": "rss",
+      "tier": "T1",
+      "interval_minutes": 120,
+      "tags": [
+        "扩展信源",
+        "官方博客"
+      ],
+      "config": {
+        "feedUrl": "https://devblogs.microsoft.com/foundry/feed/",
+        "allowUrlPrefixes": [
+          "https://devblogs.microsoft.com/foundry/"
+        ],
+        "publisherRole": "organization",
+        "publisherUrlPrefixes": [
+          "https://devblogs.microsoft.com/foundry/"
+        ],
+        "publisherRequiresDiscovery": true,
+        "_aihot": {
+          "initialBackfillLimit": 2
+        }
+      }
+    },
+    {
+      "id": "rss-nvidia-developer-ai",
+      "name": "NVIDIA 开发者 · 生成式 AI",
+      "kind": "rss",
+      "tier": "T1",
+      "interval_minutes": 120,
+      "tags": [
+        "扩展信源",
+        "官方博客"
+      ],
+      "config": {
+        "feedUrl": "https://developer.nvidia.com/blog/category/generative-ai/feed/",
+        "allowUrlPrefixes": [
+          "https://developer.nvidia.com/blog/"
+        ],
+        "publisherRole": "organization",
+        "publisherUrlPrefixes": [
+          "https://developer.nvidia.com/blog/"
+        ],
+        "publisherRequiresDiscovery": true,
+        "_aihot": {
+          "initialBackfillLimit": 2
+        }
+      }
+    },
+    {
+      "id": "rss-mlflow-blog",
+      "name": "MLflow 官方博客",
+      "kind": "rss",
+      "tier": "T1",
+      "interval_minutes": 120,
+      "tags": [
+        "扩展信源",
+        "官方博客"
+      ],
+      "config": {
+        "feedUrl": "https://mlflow.org/blog/rss.xml",
+        "allowUrlPrefixes": [
+          "https://mlflow.org/blog/"
+        ],
+        "publisherRole": "organization",
+        "publisherUrlPrefixes": [
+          "https://mlflow.org/blog/"
+        ],
+        "publisherRequiresDiscovery": true,
+        "_aihot": {
+          "initialBackfillLimit": 2
+        }
+      }
+    },
+    {
+      "id": "rss-apple-ml",
+      "name": "Apple 机器学习研究",
+      "kind": "rss",
+      "tier": "T1",
+      "interval_minutes": 120,
+      "tags": [
+        "扩展信源",
+        "官方博客"
+      ],
+      "config": {
+        "feedUrl": "https://machinelearning.apple.com/rss.xml",
+        "allowUrlPrefixes": [
+          "https://machinelearning.apple.com/research/"
+        ],
+        "publisherRole": "organization",
+        "publisherUrlPrefixes": [
+          "https://machinelearning.apple.com/research/"
+        ],
+        "publisherRequiresDiscovery": true,
+        "_aihot": {
+          "initialBackfillLimit": 2
+        }
+      }
+    },
+    {
+      "id": "rss-fastai",
+      "name": "fast.ai 官方博客",
+      "kind": "rss",
+      "tier": "T1",
+      "interval_minutes": 120,
+      "tags": [
+        "扩展信源",
+        "官方博客"
+      ],
+      "config": {
+        "feedUrl": "https://www.fast.ai/index.xml",
+        "allowUrlPrefixes": [
+          "https://www.fast.ai/posts/"
+        ],
+        "publisherRole": "organization",
+        "publisherUrlPrefixes": [
+          "https://www.fast.ai/posts/"
+        ],
+        "publisherRequiresDiscovery": true,
+        "_aihot": {
+          "initialBackfillLimit": 2
+        }
+      }
+    },
+    {
+      "id": "rss-neo4j-ai",
+      "name": "Neo4j · 生成式 AI",
+      "kind": "rss",
+      "tier": "T1",
+      "interval_minutes": 120,
+      "tags": [
+        "扩展信源",
+        "官方博客"
+      ],
+      "config": {
+        "feedUrl": "https://neo4j.com/blog/genai/feed/",
+        "allowUrlPrefixes": [
+          "https://neo4j.com/blog/"
+        ],
+        "publisherRole": "organization",
+        "publisherUrlPrefixes": [
+          "https://neo4j.com/blog/"
+        ],
+        "publisherRequiresDiscovery": true,
+        "_aihot": {
+          "initialBackfillLimit": 2
+        }
+      }
+    },
+    {
+      "id": "rss-aws-news-ai",
+      "name": "AWS News · 人工智能",
+      "kind": "rss",
+      "tier": "T1",
+      "interval_minutes": 120,
+      "tags": [
+        "扩展信源",
+        "官方博客"
+      ],
+      "config": {
+        "feedUrl": "https://aws.amazon.com/blogs/aws/category/artificial-intelligence/feed/",
+        "allowUrlPrefixes": [
+          "https://aws.amazon.com/blogs/aws/"
+        ],
+        "publisherRole": "organization",
+        "publisherUrlPrefixes": [
+          "https://aws.amazon.com/blogs/aws/"
+        ],
+        "publisherRequiresDiscovery": true,
+        "_aihot": {
+          "initialBackfillLimit": 2
+        }
+      }
+    },
+    {
+      "id": "rss-dsp-blog",
+      "name": "Spotify 机器学习研究",
+      "kind": "rss",
+      "tier": "T1",
+      "interval_minutes": 120,
+      "tags": [
+        "扩展信源",
+        "官方博客"
+      ],
+      "config": {
+        "feedUrl": "https://research.atspotify.com/feed/",
+        "allowUrlPrefixes": [
+          "https://research.atspotify.com/"
+        ],
+        "publisherRole": "organization",
+        "publisherUrlPrefixes": [
+          "https://research.atspotify.com/"
+        ],
+        "publisherRequiresDiscovery": true,
+        "_aihot": {
+          "initialBackfillLimit": 2
+        }
+      }
+    },
+    {
+      "id": "rss-qbit-news",
+      "name": "量子位",
+      "kind": "rss",
+      "tier": "T2",
+      "interval_minutes": 90,
+      "tags": [
+        "扩展信源",
+        "行业媒体"
+      ],
+      "config": {
+        "feedUrl": "https://www.qbitai.com/feed",
+        "allowUrlPrefixes": [
+          "https://www.qbitai.com/"
+        ],
+        "_aihot": {
+          "initialBackfillLimit": 2
+        }
+      }
+    },
+    {
+      "id": "rss-interconnects",
+      "name": "Nathan Lambert · Interconnects",
+      "kind": "rss",
+      "tier": "T2",
+      "interval_minutes": 90,
+      "tags": [
+        "扩展信源",
+        "作者通讯"
+      ],
+      "config": {
+        "feedUrl": "https://www.interconnects.ai/feed",
+        "allowUrlPrefixes": [
+          "https://www.interconnects.ai/p/"
+        ],
+        "_aihot": {
+          "initialBackfillLimit": 2
+        }
+      }
+    },
+    {
+      "id": "rss-raschka",
+      "name": "Sebastian Raschka · Ahead of AI",
+      "kind": "rss",
+      "tier": "T2",
+      "interval_minutes": 90,
+      "tags": [
+        "扩展信源",
+        "作者通讯"
+      ],
+      "config": {
+        "feedUrl": "https://magazine.sebastianraschka.com/feed",
+        "allowUrlPrefixes": [
+          "https://magazine.sebastianraschka.com/p/"
+        ],
+        "_aihot": {
+          "initialBackfillLimit": 2
+        }
+      }
+    },
+    {
+      "id": "rss-mollick",
+      "name": "Ethan Mollick · One Useful Thing",
+      "kind": "rss",
+      "tier": "T2",
+      "interval_minutes": 90,
+      "tags": [
+        "扩展信源",
+        "作者通讯"
+      ],
+      "config": {
+        "feedUrl": "https://www.oneusefulthing.org/feed",
+        "allowUrlPrefixes": [
+          "https://www.oneusefulthing.org/p/"
+        ],
+        "_aihot": {
+          "initialBackfillLimit": 2
+        }
+      }
+    },
+    {
+      "id": "rss-marktechpost",
+      "name": "MarkTechPost",
+      "kind": "rss",
+      "tier": "T2",
+      "interval_minutes": 90,
+      "tags": [
+        "扩展信源",
+        "行业媒体"
+      ],
+      "config": {
+        "feedUrl": "https://www.marktechpost.com/feed/",
+        "allowUrlPrefixes": [
+          "https://www.marktechpost.com/"
+        ],
+        "_aihot": {
+          "initialBackfillLimit": 2
+        }
+      }
+    },
+    {
+      "id": "rss-testingcatalog",
+      "name": "TestingCatalog AI 新闻",
+      "kind": "rss",
+      "tier": "T2",
+      "interval_minutes": 90,
+      "tags": [
+        "扩展信源",
+        "行业媒体"
+      ],
+      "config": {
+        "feedUrl": "https://www.testingcatalog.com/rss/",
+        "allowUrlPrefixes": [
+          "https://www.testingcatalog.com/"
+        ],
+        "_aihot": {
+          "initialBackfillLimit": 2
+        }
+      }
+    },
+    {
+      "id": "rss-turingpost",
+      "name": "Turing Post",
+      "kind": "rss",
+      "tier": "T2",
+      "interval_minutes": 90,
+      "tags": [
+        "扩展信源",
+        "行业媒体"
+      ],
+      "config": {
+        "feedUrl": "https://www.turingpost.com/feed",
+        "allowUrlPrefixes": [
+          "https://www.turingpost.com/p/"
+        ],
+        "_aihot": {
+          "initialBackfillLimit": 2
+        }
+      }
+    },
+    {
+      "id": "rss-tldr-ai",
+      "name": "The Rundown AI",
+      "kind": "rss",
+      "tier": "T2",
+      "interval_minutes": 90,
+      "tags": [
+        "扩展信源",
+        "行业媒体"
+      ],
+      "config": {
+        "feedUrl": "https://rss.beehiiv.com/feeds/2R3C6Bt5wj.xml",
+        "allowUrlPrefixes": [
+          "https://therundownai.beehiiv.com/p/",
+          "https://www.therundown.ai/p/"
+        ],
+        "_aihot": {
+          "initialBackfillLimit": 2
+        }
+      }
+    },
+    {
+      "id": "rss-dou",
+      "name": "宝玉的分享",
+      "kind": "rss",
+      "tier": "T2",
+      "interval_minutes": 90,
+      "tags": [
+        "扩展信源",
+        "作者通讯"
+      ],
+      "config": {
+        "feedUrl": "https://baoyu.io/feed.xml",
+        "allowUrlPrefixes": [
+          "https://baoyu.io/"
+        ],
+        "_aihot": {
+          "initialBackfillLimit": 2
+        }
+      }
+    },
+    {
+      "id": "gh-release-claude-code",
+      "name": "anthropics/claude-code 正式版",
+      "kind": "json_list",
+      "tier": "T1",
+      "interval_minutes": 240,
+      "tags": [
+        "扩展信源",
+        "开源发布"
+      ],
+      "config": {
+        "url": "https://api.github.com/repos/anthropics/claude-code/releases?per_page=20",
+        "titlePrefix": "claude-code",
+        "titlePaths": [
+          "name",
+          "tag_name"
+        ],
+        "urlTemplate": "{raw:html_url}",
+        "summaryPaths": [
+          "body"
+        ],
+        "summaryIsBody": true,
+        "publishedAtPath": "published_at",
+        "publishedAfter": "2000-01-01T00:00:00Z",
+        "externalIdPath": "id",
+        "requireBoolean": [
+          {
+            "path": "prerelease",
+            "equals": false
+          },
+          {
+            "path": "draft",
+            "equals": false
+          }
+        ],
+        "allowUrlPrefixes": [
+          "https://github.com/anthropics/claude-code/releases/tag/"
+        ],
+        "publisherRole": "organization",
+        "publisherUrlPrefixes": [
+          "https://github.com/anthropics/claude-code/releases/tag/"
+        ],
+        "publisherRequiresDiscovery": true,
+        "_aihot": {
+          "initialBackfillLimit": 1
+        }
+      }
+    },
+    {
+      "id": "gh-release-anthropic-sdk-python",
+      "name": "anthropics/anthropic-sdk-python 正式版",
+      "kind": "json_list",
+      "tier": "T1",
+      "interval_minutes": 240,
+      "tags": [
+        "扩展信源",
+        "开源发布"
+      ],
+      "config": {
+        "url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=20",
+        "titlePrefix": "anthropic-sdk-python",
+        "titlePaths": [
+          "name",
+          "tag_name"
+        ],
+        "urlTemplate": "{raw:html_url}",
+        "summaryPaths": [
+          "body"
+        ],
+        "summaryIsBody": true,
+        "publishedAtPath": "published_at",
+        "publishedAfter": "2000-01-01T00:00:00Z",
+        "externalIdPath": "id",
+        "requireBoolean": [
+          {
+            "path": "prerelease",
+            "equals": false
+          },
+          {
+            "path": "draft",
+            "equals": false
+          }
+        ],
+        "allowUrlPrefixes": [
+          "https://github.com/anthropics/anthropic-sdk-python/releases/tag/"
+        ],
+        "publisherRole": "organization",
+        "publisherUrlPrefixes": [
+          "https://github.com/anthropics/anthropic-sdk-python/releases/tag/"
+        ],
+        "publisherRequiresDiscovery": true,
+        "_aihot": {
+          "initialBackfillLimit": 1
+        }
+      }
+    },
+    {
+      "id": "gh-release-codex",
+      "name": "openai/codex 正式版",
+      "kind": "json_list",
+      "tier": "T1",
+      "interval_minutes": 240,
+      "tags": [
+        "扩展信源",
+        "开源发布"
+      ],
+      "config": {
+        "url": "https://api.github.com/repos/openai/codex/releases?per_page=20",
+        "titlePrefix": "codex",
+        "titlePaths": [
+          "name",
+          "tag_name"
+        ],
+        "urlTemplate": "{raw:html_url}",
+        "summaryPaths": [
+          "body"
+        ],
+        "summaryIsBody": true,
+        "publishedAtPath": "published_at",
+        "publishedAfter": "2000-01-01T00:00:00Z",
+        "externalIdPath": "id",
+        "requireBoolean": [
+          {
+            "path": "prerelease",
+            "equals": false
+          },
+          {
+            "path": "draft",
+            "equals": false
+          }
+        ],
+        "allowUrlPrefixes": [
+          "https://github.com/openai/codex/releases/tag/"
+        ],
+        "publisherRole": "organization",
+        "publisherUrlPrefixes": [
+          "https://github.com/openai/codex/releases/tag/"
+        ],
+        "publisherRequiresDiscovery": true,
+        "_aihot": {
+          "initialBackfillLimit": 1
+        }
+      }
+    },
+    {
+      "id": "gh-release-openai-agents-python",
+      "name": "openai/openai-agents-python 正式版",
+      "kind": "json_list",
+      "tier": "T1",
+      "interval_minutes": 240,
+      "tags": [
+        "扩展信源",
+        "开源发布"
+      ],
+      "config": {
+        "url": "https://api.github.com/repos/openai/openai-agents-python/releases?per_page=20",
+        "titlePrefix": "openai-agents-python",
+        "titlePaths": [
+          "name",
+          "tag_name"
+        ],
+        "urlTemplate": "{raw:html_url}",
+        "summaryPaths": [
+          "body"
+        ],
+        "summaryIsBody": true,
+        "publishedAtPath": "published_at",
+        "publishedAfter": "2000-01-01T00:00:00Z",
+        "externalIdPath": "id",
+        "requireBoolean": [
+          {
+            "path": "prerelease",
+            "equals": false
+          },
+          {
+            "path": "draft",
+            "equals": false
+          }
+        ],
+        "allowUrlPrefixes": [
+          "https://github.com/openai/openai-agents-python/releases/tag/"
+        ],
+        "publisherRole": "organization",
+        "publisherUrlPrefixes": [
+          "https://github.com/openai/openai-agents-python/releases/tag/"
+        ],
+        "publisherRequiresDiscovery": true,
+        "_aihot": {
+          "initialBackfillLimit": 1
+        }
+      }
+    },
+    {
+      "id": "gh-release-gemini-cli",
+      "name": "google-gemini/gemini-cli 正式版",
+      "kind": "json_list",
+      "tier": "T1",
+      "interval_minutes": 240,
+      "tags": [
+        "扩展信源",
+        "开源发布"
+      ],
+      "config": {
+        "url": "https://api.github.com/repos/google-gemini/gemini-cli/releases?per_page=20",
+        "titlePrefix": "gemini-cli",
+        "titlePaths": [
+          "name",
+          "tag_name"
+        ],
+        "urlTemplate": "{raw:html_url}",
+        "summaryPaths": [
+          "body"
+        ],
+        "summaryIsBody": true,
+        "publishedAtPath": "published_at",
+        "publishedAfter": "2000-01-01T00:00:00Z",
+        "externalIdPath": "id",
+        "requireBoolean": [
+          {
+            "path": "prerelease",
+            "equals": false
+          },
+          {
+            "path": "draft",
+            "equals": false
+          }
+        ],
+        "allowUrlPrefixes": [
+          "https://github.com/google-gemini/gemini-cli/releases/tag/"
+        ],
+        "publisherRole": "organization",
+        "publisherUrlPrefixes": [
+          "https://github.com/google-gemini/gemini-cli/releases/tag/"
+        ],
+        "publisherRequiresDiscovery": true,
+        "_aihot": {
+          "initialBackfillLimit": 1
+        }
+      }
+    },
+    {
+      "id": "gh-release-adk-python",
+      "name": "google/adk-python 正式版",
+      "kind": "json_list",
+      "tier": "T1",
+      "interval_minutes": 240,
+      "tags": [
+        "扩展信源",
+        "开源发布"
+      ],
+      "config": {
+        "url": "https://api.github.com/repos/google/adk-python/releases?per_page=20",
+        "titlePrefix": "adk-python",
+        "titlePaths": [
+          "name",
+          "tag_name"
+        ],
+        "urlTemplate": "{raw:html_url}",
+        "summaryPaths": [
+          "body"
+        ],
+        "summaryIsBody": true,
+        "publishedAtPath": "published_at",
+        "publishedAfter": "2000-01-01T00:00:00Z",
+        "externalIdPath": "id",
+        "requireBoolean": [
+          {
+            "path": "prerelease",
+            "equals": false
+          },
+          {
+            "path": "draft",
+            "equals": false
+          }
+        ],
+        "allowUrlPrefixes": [
+          "https://github.com/google/adk-python/releases/tag/"
+        ],
+        "publisherRole": "organization",
+        "publisherUrlPrefixes": [
+          "https://github.com/google/adk-python/releases/tag/"
+        ],
+        "publisherRequiresDiscovery": true,
+        "_aihot": {
+          "initialBackfillLimit": 1
+        }
+      }
+    },
+    {
+      "id": "gh-release-transformers",
+      "name": "huggingface/transformers 正式版",
+      "kind": "json_list",
+      "tier": "T1",
+      "interval_minutes": 240,
+      "tags": [
+        "扩展信源",
+        "开源发布"
+      ],
+      "config": {
+        "url": "https://api.github.com/repos/huggingface/transformers/releases?per_page=20",
+        "titlePrefix": "transformers",
+        "titlePaths": [
+          "name",
+          "tag_name"
+        ],
+        "urlTemplate": "{raw:html_url}",
+        "summaryPaths": [
+          "body"
+        ],
+        "summaryIsBody": true,
+        "publishedAtPath": "published_at",
+        "publishedAfter": "2000-01-01T00:00:00Z",
+        "externalIdPath": "id",
+        "requireBoolean": [
+          {
+            "path": "prerelease",
+            "equals": false
+          },
+          {
+            "path": "draft",
+            "equals": false
+          }
+        ],
+        "allowUrlPrefixes": [
+          "https://github.com/huggingface/transformers/releases/tag/"
+        ],
+        "publisherRole": "organization",
+        "publisherUrlPrefixes": [
+          "https://github.com/huggingface/transformers/releases/tag/"
+        ],
+        "publisherRequiresDiscovery": true,
+        "_aihot": {
+          "initialBackfillLimit": 1
+        }
+      }
+    },
+    {
+      "id": "gh-release-diffusers",
+      "name": "huggingface/diffusers 正式版",
+      "kind": "json_list",
+      "tier": "T1",
+      "interval_minutes": 240,
+      "tags": [
+        "扩展信源",
+        "开源发布"
+      ],
+      "config": {
+        "url": "https://api.github.com/repos/huggingface/diffusers/releases?per_page=20",
+        "titlePrefix": "diffusers",
+        "titlePaths": [
+          "name",
+          "tag_name"
+        ],
+        "urlTemplate": "{raw:html_url}",
+        "summaryPaths": [
+          "body"
+        ],
+        "summaryIsBody": true,
+        "publishedAtPath": "published_at",
+        "publishedAfter": "2000-01-01T00:00:00Z",
+        "externalIdPath": "id",
+        "requireBoolean": [
+          {
+            "path": "prerelease",
+            "equals": false
+          },
+          {
+            "path": "draft",
+            "equals": false
+          }
+        ],
+        "allowUrlPrefixes": [
+          "https://github.com/huggingface/diffusers/releases/tag/"
+        ],
+        "publisherRole": "organization",
+        "publisherUrlPrefixes": [
+          "https://github.com/huggingface/diffusers/releases/tag/"
+        ],
+        "publisherRequiresDiscovery": true,
+        "_aihot": {
+          "initialBackfillLimit": 1
+        }
+      }
+    },
+    {
+      "id": "gh-release-peft",
+      "name": "huggingface/peft 正式版",
+      "kind": "json_list",
+      "tier": "T1",
+      "interval_minutes": 240,
+      "tags": [
+        "扩展信源",
+        "开源发布"
+      ],
+      "config": {
+        "url": "https://api.github.com/repos/huggingface/peft/releases?per_page=20",
+        "titlePrefix": "peft",
+        "titlePaths": [
+          "name",
+          "tag_name"
+        ],
+        "urlTemplate": "{raw:html_url}",
+        "summaryPaths": [
+          "body"
+        ],
+        "summaryIsBody": true,
+        "publishedAtPath": "published_at",
+        "publishedAfter": "2000-01-01T00:00:00Z",
+        "externalIdPath": "id",
+        "requireBoolean": [
+          {
+            "path": "prerelease",
+            "equals": false
+          },
+          {
+            "path": "draft",
+            "equals": false
+          }
+        ],
+        "allowUrlPrefixes": [
+          "https://github.com/huggingface/peft/releases/tag/"
+        ],
+        "publisherRole": "organization",
+        "publisherUrlPrefixes": [
+          "https://github.com/huggingface/peft/releases/tag/"
+        ],
+        "publisherRequiresDiscovery": true,
+        "_aihot": {
+          "initialBackfillLimit": 1
+        }
+      }
+    },
+    {
+      "id": "gh-release-vllm",
+      "name": "vllm-project/vllm 正式版",
+      "kind": "json_list",
+      "tier": "T1",
+      "interval_minutes": 240,
+      "tags": [
+        "扩展信源",
+        "开源发布"
+      ],
+      "config": {
+        "url": "https://api.github.com/repos/vllm-project/vllm/releases?per_page=20",
+        "titlePrefix": "vllm",
+        "titlePaths": [
+          "name",
+          "tag_name"
+        ],
+        "urlTemplate": "{raw:html_url}",
+        "summaryPaths": [
+          "body"
+        ],
+        "summaryIsBody": true,
+        "publishedAtPath": "published_at",
+        "publishedAfter": "2000-01-01T00:00:00Z",
+        "externalIdPath": "id",
+        "requireBoolean": [
+          {
+            "path": "prerelease",
+            "equals": false
+          },
+          {
+            "path": "draft",
+            "equals": false
+          }
+        ],
+        "allowUrlPrefixes": [
+          "https://github.com/vllm-project/vllm/releases/tag/"
+        ],
+        "publisherRole": "organization",
+        "publisherUrlPrefixes": [
+          "https://github.com/vllm-project/vllm/releases/tag/"
+        ],
+        "publisherRequiresDiscovery": true,
+        "_aihot": {
+          "initialBackfillLimit": 1
+        }
+      }
+    },
+    {
+      "id": "gh-release-sglang",
+      "name": "sgl-project/sglang 正式版",
+      "kind": "json_list",
+      "tier": "T1",
+      "interval_minutes": 240,
+      "tags": [
+        "扩展信源",
+        "开源发布"
+      ],
+      "config": {
+        "url": "https://api.github.com/repos/sgl-project/sglang/releases?per_page=20",
+        "titlePrefix": "sglang",
+        "titlePaths": [
+          "name",
+          "tag_name"
+        ],
+        "urlTemplate": "{raw:html_url}",
+        "summaryPaths": [
+          "body"
+        ],
+        "summaryIsBody": true,
+        "publishedAtPath": "published_at",
+        "publishedAfter": "2000-01-01T00:00:00Z",
+        "externalIdPath": "id",
+        "requireBoolean": [
+          {
+            "path": "prerelease",
+            "equals": false
+          },
+          {
+            "path": "draft",
+            "equals": false
+          }
+        ],
+        "allowUrlPrefixes": [
+          "https://github.com/sgl-project/sglang/releases/tag/"
+        ],
+        "publisherRole": "organization",
+        "publisherUrlPrefixes": [
+          "https://github.com/sgl-project/sglang/releases/tag/"
+        ],
+        "publisherRequiresDiscovery": true,
+        "_aihot": {
+          "initialBackfillLimit": 1
+        }
+      }
+    },
+    {
+      "id": "gh-release-ollama",
+      "name": "ollama/ollama 正式版",
+      "kind": "json_list",
+      "tier": "T1",
+      "interval_minutes": 240,
+      "tags": [
+        "扩展信源",
+        "开源发布"
+      ],
+      "config": {
+        "url": "https://api.github.com/repos/ollama/ollama/releases?per_page=20",
+        "titlePrefix": "ollama",
+        "titlePaths": [
+          "name",
+          "tag_name"
+        ],
+        "urlTemplate": "{raw:html_url}",
+        "summaryPaths": [
+          "body"
+        ],
+        "summaryIsBody": true,
+        "publishedAtPath": "published_at",
+        "publishedAfter": "2000-01-01T00:00:00Z",
+        "externalIdPath": "id",
+        "requireBoolean": [
+          {
+            "path": "prerelease",
+            "equals": false
+          },
+          {
+            "path": "draft",
+            "equals": false
+          }
+        ],
+        "allowUrlPrefixes": [
+          "https://github.com/ollama/ollama/releases/tag/"
+        ],
+        "publisherRole": "organization",
+        "publisherUrlPrefixes": [
+          "https://github.com/ollama/ollama/releases/tag/"
+        ],
+        "publisherRequiresDiscovery": true,
+        "_aihot": {
+          "initialBackfillLimit": 1
+        }
+      }
+    },
+    {
+      "id": "gh-release-mlx",
+      "name": "ml-explore/mlx 正式版",
+      "kind": "json_list",
+      "tier": "T1",
+      "interval_minutes": 240,
+      "tags": [
+        "扩展信源",
+        "开源发布"
+      ],
+      "config": {
+        "url": "https://api.github.com/repos/ml-explore/mlx/releases?per_page=20",
+        "titlePrefix": "mlx",
+        "titlePaths": [
+          "name",
+          "tag_name"
+        ],
+        "urlTemplate": "{raw:html_url}",
+        "summaryPaths": [
+          "body"
+        ],
+        "summaryIsBody": true,
+        "publishedAtPath": "published_at",
+        "publishedAfter": "2000-01-01T00:00:00Z",
+        "externalIdPath": "id",
+        "requireBoolean": [
+          {
+            "path": "prerelease",
+            "equals": false
+          },
+          {
+            "path": "draft",
+            "equals": false
+          }
+        ],
+        "allowUrlPrefixes": [
+          "https://github.com/ml-explore/mlx/releases/tag/"
+        ],
+        "publisherRole": "organization",
+        "publisherUrlPrefixes": [
+          "https://github.com/ml-explore/mlx/releases/tag/"
+        ],
+        "publisherRequiresDiscovery": true,
+        "_aihot": {
+          "initialBackfillLimit": 1
+        }
+      }
+    },
+    {
+      "id": "gh-release-mlx-lm",
+      "name": "ml-explore/mlx-lm 正式版",
+      "kind": "json_list",
+      "tier": "T1",
+      "interval_minutes": 240,
+      "tags": [
+        "扩展信源",
+        "开源发布"
+      ],
+      "config": {
+        "url": "https://api.github.com/repos/ml-explore/mlx-lm/releases?per_page=20",
+        "titlePrefix": "mlx-lm",
+        "titlePaths": [
+          "name",
+          "tag_name"
+        ],
+        "urlTemplate": "{raw:html_url}",
+        "summaryPaths": [
+          "body"
+        ],
+        "summaryIsBody": true,
+        "publishedAtPath": "published_at",
+        "publishedAfter": "2000-01-01T00:00:00Z",
+        "externalIdPath": "id",
+        "requireBoolean": [
+          {
+            "path": "prerelease",
+            "equals": false
+          },
+          {
+            "path": "draft",
+            "equals": false
+          }
+        ],
+        "allowUrlPrefixes": [
+          "https://github.com/ml-explore/mlx-lm/releases/tag/"
+        ],
+        "publisherRole": "organization",
+        "publisherUrlPrefixes": [
+          "https://github.com/ml-explore/mlx-lm/releases/tag/"
+        ],
+        "publisherRequiresDiscovery": true,
+        "_aihot": {
+          "initialBackfillLimit": 1
+        }
+      }
+    },
+    {
+      "id": "gh-release-agent-framework",
+      "name": "microsoft/agent-framework 正式版",
+      "kind": "json_list",
+      "tier": "T1",
+      "interval_minutes": 240,
+      "tags": [
+        "扩展信源",
+        "开源发布"
+      ],
+      "config": {
+        "url": "https://api.github.com/repos/microsoft/agent-framework/releases?per_page=20",
+        "titlePrefix": "agent-framework",
+        "titlePaths": [
+          "name",
+          "tag_name"
+        ],
+        "urlTemplate": "{raw:html_url}",
+        "summaryPaths": [
+          "body"
+        ],
+        "summaryIsBody": true,
+        "publishedAtPath": "published_at",
+        "publishedAfter": "2000-01-01T00:00:00Z",
+        "externalIdPath": "id",
+        "requireBoolean": [
+          {
+            "path": "prerelease",
+            "equals": false
+          },
+          {
+            "path": "draft",
+            "equals": false
+          }
+        ],
+        "allowUrlPrefixes": [
+          "https://github.com/microsoft/agent-framework/releases/tag/"
+        ],
+        "publisherRole": "organization",
+        "publisherUrlPrefixes": [
+          "https://github.com/microsoft/agent-framework/releases/tag/"
+        ],
+        "publisherRequiresDiscovery": true,
+        "_aihot": {
+          "initialBackfillLimit": 1
+        }
+      }
+    },
+    {
+      "id": "gh-release-langchain",
+      "name": "langchain-ai/langchain 正式版",
+      "kind": "json_list",
+      "tier": "T1",
+      "interval_minutes": 240,
+      "tags": [
+        "扩展信源",
+        "开源发布"
+      ],
+      "config": {
+        "url": "https://api.github.com/repos/langchain-ai/langchain/releases?per_page=20",
+        "titlePrefix": "langchain",
+        "titlePaths": [
+          "name",
+          "tag_name"
+        ],
+        "urlTemplate": "{raw:html_url}",
+        "summaryPaths": [
+          "body"
+        ],
+        "summaryIsBody": true,
+        "publishedAtPath": "published_at",
+        "publishedAfter": "2000-01-01T00:00:00Z",
+        "externalIdPath": "id",
+        "requireBoolean": [
+          {
+            "path": "prerelease",
+            "equals": false
+          },
+          {
+            "path": "draft",
+            "equals": false
+          }
+        ],
+        "allowUrlPrefixes": [
+          "https://github.com/langchain-ai/langchain/releases/tag/"
+        ],
+        "publisherRole": "organization",
+        "publisherUrlPrefixes": [
+          "https://github.com/langchain-ai/langchain/releases/tag/"
+        ],
+        "publisherRequiresDiscovery": true,
+        "_aihot": {
+          "initialBackfillLimit": 1
+        }
+      }
+    },
+    {
+      "id": "gh-release-langgraph",
+      "name": "langchain-ai/langgraph 正式版",
+      "kind": "json_list",
+      "tier": "T1",
+      "interval_minutes": 240,
+      "tags": [
+        "扩展信源",
+        "开源发布"
+      ],
+      "config": {
+        "url": "https://api.github.com/repos/langchain-ai/langgraph/releases?per_page=20",
+        "titlePrefix": "langgraph",
+        "titlePaths": [
+          "name",
+          "tag_name"
+        ],
+        "urlTemplate": "{raw:html_url}",
+        "summaryPaths": [
+          "body"
+        ],
+        "summaryIsBody": true,
+        "publishedAtPath": "published_at",
+        "publishedAfter": "2000-01-01T00:00:00Z",
+        "externalIdPath": "id",
+        "requireBoolean": [
+          {
+            "path": "prerelease",
+            "equals": false
+          },
+          {
+            "path": "draft",
+            "equals": false
+          }
+        ],
+        "allowUrlPrefixes": [
+          "https://github.com/langchain-ai/langgraph/releases/tag/"
+        ],
+        "publisherRole": "organization",
+        "publisherUrlPrefixes": [
+          "https://github.com/langchain-ai/langgraph/releases/tag/"
+        ],
+        "publisherRequiresDiscovery": true,
+        "_aihot": {
+          "initialBackfillLimit": 1
+        }
+      }
+    },
+    {
+      "id": "gh-release-llama-index",
+      "name": "run-llama/llama_index 正式版",
+      "kind": "json_list",
+      "tier": "T1",
+      "interval_minutes": 240,
+      "tags": [
+        "扩展信源",
+        "开源发布"
+      ],
+      "config": {
+        "url": "https://api.github.com/repos/run-llama/llama_index/releases?per_page=20",
+        "titlePrefix": "llama_index",
+        "titlePaths": [
+          "name",
+          "tag_name"
+        ],
+        "urlTemplate": "{raw:html_url}",
+        "summaryPaths": [
+          "body"
+        ],
+        "summaryIsBody": true,
+        "publishedAtPath": "published_at",
+        "publishedAfter": "2000-01-01T00:00:00Z",
+        "externalIdPath": "id",
+        "requireBoolean": [
+          {
+            "path": "prerelease",
+            "equals": false
+          },
+          {
+            "path": "draft",
+            "equals": false
+          }
+        ],
+        "allowUrlPrefixes": [
+          "https://github.com/run-llama/llama_index/releases/tag/"
+        ],
+        "publisherRole": "organization",
+        "publisherUrlPrefixes": [
+          "https://github.com/run-llama/llama_index/releases/tag/"
+        ],
+        "publisherRequiresDiscovery": true,
+        "_aihot": {
+          "initialBackfillLimit": 1
+        }
+      }
+    },
+    {
+      "id": "gh-release-litellm",
+      "name": "BerriAI/litellm 正式版",
+      "kind": "json_list",
+      "tier": "T1",
+      "interval_minutes": 240,
+      "tags": [
+        "扩展信源",
+        "开源发布"
+      ],
+      "config": {
+        "url": "https://api.github.com/repos/BerriAI/litellm/releases?per_page=20",
+        "titlePrefix": "litellm",
+        "titlePaths": [
+          "name",
+          "tag_name"
+        ],
+        "urlTemplate": "{raw:html_url}",
+        "summaryPaths": [
+          "body"
+        ],
+        "summaryIsBody": true,
+        "publishedAtPath": "published_at",
+        "publishedAfter": "2000-01-01T00:00:00Z",
+        "externalIdPath": "id",
+        "requireBoolean": [
+          {
+            "path": "prerelease",
+            "equals": false
+          },
+          {
+            "path": "draft",
+            "equals": false
+          }
+        ],
+        "allowUrlPrefixes": [
+          "https://github.com/BerriAI/litellm/releases/tag/"
+        ],
+        "publisherRole": "organization",
+        "publisherUrlPrefixes": [
+          "https://github.com/BerriAI/litellm/releases/tag/"
+        ],
+        "publisherRequiresDiscovery": true,
+        "_aihot": {
+          "initialBackfillLimit": 1
+        }
+      }
+    },
+    {
+      "id": "gh-release-ai-sdk-provider",
+      "name": "OpenRouterTeam/ai-sdk-provider 正式版",
+      "kind": "json_list",
+      "tier": "T1",
+      "interval_minutes": 240,
+      "tags": [
+        "扩展信源",
+        "开源发布"
+      ],
+      "config": {
+        "url": "https://api.github.com/repos/OpenRouterTeam/ai-sdk-provider/releases?per_page=20",
+        "titlePrefix": "ai-sdk-provider",
+        "titlePaths": [
+          "name",
+          "tag_name"
+        ],
+        "urlTemplate": "{raw:html_url}",
+        "summaryPaths": [
+          "body"
+        ],
+        "summaryIsBody": true,
+        "publishedAtPath": "published_at",
+        "publishedAfter": "2000-01-01T00:00:00Z",
+        "externalIdPath": "id",
+        "requireBoolean": [
+          {
+            "path": "prerelease",
+            "equals": false
+          },
+          {
+            "path": "draft",
+            "equals": false
+          }
+        ],
+        "allowUrlPrefixes": [
+          "https://github.com/OpenRouterTeam/ai-sdk-provider/releases/tag/"
+        ],
+        "publisherRole": "organization",
+        "publisherUrlPrefixes": [
+          "https://github.com/OpenRouterTeam/ai-sdk-provider/releases/tag/"
+        ],
+        "publisherRequiresDiscovery": true,
+        "_aihot": {
+          "initialBackfillLimit": 1
+        }
+      }
+    },
+    {
+      "id": "gh-release-comfyui",
+      "name": "Comfy-Org/ComfyUI 正式版",
+      "kind": "json_list",
+      "tier": "T1",
+      "interval_minutes": 240,
+      "tags": [
+        "扩展信源",
+        "开源发布"
+      ],
+      "config": {
+        "url": "https://api.github.com/repos/Comfy-Org/ComfyUI/releases?per_page=20",
+        "titlePrefix": "ComfyUI",
+        "titlePaths": [
+          "name",
+          "tag_name"
+        ],
+        "urlTemplate": "{raw:html_url}",
+        "summaryPaths": [
+          "body"
+        ],
+        "summaryIsBody": true,
+        "publishedAtPath": "published_at",
+        "publishedAfter": "2000-01-01T00:00:00Z",
+        "externalIdPath": "id",
+        "requireBoolean": [
+          {
+            "path": "prerelease",
+            "equals": false
+          },
+          {
+            "path": "draft",
+            "equals": false
+          }
+        ],
+        "allowUrlPrefixes": [
+          "https://github.com/Comfy-Org/ComfyUI/releases/tag/"
+        ],
+        "publisherRole": "organization",
+        "publisherUrlPrefixes": [
+          "https://github.com/Comfy-Org/ComfyUI/releases/tag/"
+        ],
+        "publisherRequiresDiscovery": true,
+        "_aihot": {
+          "initialBackfillLimit": 1
+        }
+      }
+    },
+    {
+      "id": "gh-release-gradio",
+      "name": "gradio-app/gradio 正式版",
+      "kind": "json_list",
+      "tier": "T1",
+      "interval_minutes": 240,
+      "tags": [
+        "扩展信源",
+        "开源发布"
+      ],
+      "config": {
+        "url": "https://api.github.com/repos/gradio-app/gradio/releases?per_page=20",
+        "titlePrefix": "gradio",
+        "titlePaths": [
+          "name",
+          "tag_name"
+        ],
+        "urlTemplate": "{raw:html_url}",
+        "summaryPaths": [
+          "body"
+        ],
+        "summaryIsBody": true,
+        "publishedAtPath": "published_at",
+        "publishedAfter": "2000-01-01T00:00:00Z",
+        "externalIdPath": "id",
+        "requireBoolean": [
+          {
+            "path": "prerelease",
+            "equals": false
+          },
+          {
+            "path": "draft",
+            "equals": false
+          }
+        ],
+        "allowUrlPrefixes": [
+          "https://github.com/gradio-app/gradio/releases/tag/"
+        ],
+        "publisherRole": "organization",
+        "publisherUrlPrefixes": [
+          "https://github.com/gradio-app/gradio/releases/tag/"
+        ],
+        "publisherRequiresDiscovery": true,
+        "_aihot": {
+          "initialBackfillLimit": 1
+        }
+      }
+    },
+    {
+      "id": "gh-release-unsloth",
+      "name": "unslothai/unsloth 正式版",
+      "kind": "json_list",
+      "tier": "T1",
+      "interval_minutes": 240,
+      "tags": [
+        "扩展信源",
+        "开源发布"
+      ],
+      "config": {
+        "url": "https://api.github.com/repos/unslothai/unsloth/releases?per_page=20",
+        "titlePrefix": "unsloth",
+        "titlePaths": [
+          "name",
+          "tag_name"
+        ],
+        "urlTemplate": "{raw:html_url}",
+        "summaryPaths": [
+          "body"
+        ],
+        "summaryIsBody": true,
+        "publishedAtPath": "published_at",
+        "publishedAfter": "2000-01-01T00:00:00Z",
+        "externalIdPath": "id",
+        "requireBoolean": [
+          {
+            "path": "prerelease",
+            "equals": false
+          },
+          {
+            "path": "draft",
+            "equals": false
+          }
+        ],
+        "allowUrlPrefixes": [
+          "https://github.com/unslothai/unsloth/releases/tag/"
+        ],
+        "publisherRole": "organization",
+        "publisherUrlPrefixes": [
+          "https://github.com/unslothai/unsloth/releases/tag/"
+        ],
+        "publisherRequiresDiscovery": true,
+        "_aihot": {
+          "initialBackfillLimit": 1
+        }
+      }
+    },
+    {
+      "id": "gh-release-tensorrt-llm",
+      "name": "NVIDIA/TensorRT-LLM 正式版",
+      "kind": "json_list",
+      "tier": "T1",
+      "interval_minutes": 240,
+      "tags": [
+        "扩展信源",
+        "开源发布"
+      ],
+      "config": {
+        "url": "https://api.github.com/repos/NVIDIA/TensorRT-LLM/releases?per_page=20",
+        "titlePrefix": "TensorRT-LLM",
+        "titlePaths": [
+          "name",
+          "tag_name"
+        ],
+        "urlTemplate": "{raw:html_url}",
+        "summaryPaths": [
+          "body"
+        ],
+        "summaryIsBody": true,
+        "publishedAtPath": "published_at",
+        "publishedAfter": "2000-01-01T00:00:00Z",
+        "externalIdPath": "id",
+        "requireBoolean": [
+          {
+            "path": "prerelease",
+            "equals": false
+          },
+          {
+            "path": "draft",
+            "equals": false
+          }
+        ],
+        "allowUrlPrefixes": [
+          "https://github.com/NVIDIA/TensorRT-LLM/releases/tag/"
+        ],
+        "publisherRole": "organization",
+        "publisherUrlPrefixes": [
+          "https://github.com/NVIDIA/TensorRT-LLM/releases/tag/"
+        ],
+        "publisherRequiresDiscovery": true,
+        "_aihot": {
+          "initialBackfillLimit": 1
+        }
+      }
+    },
+    {
+      "id": "gh-release-jax",
+      "name": "jax-ml/jax 正式版",
+      "kind": "json_list",
+      "tier": "T1",
+      "interval_minutes": 240,
+      "tags": [
+        "扩展信源",
+        "开源发布"
+      ],
+      "config": {
+        "url": "https://api.github.com/repos/jax-ml/jax/releases?per_page=20",
+        "titlePrefix": "jax",
+        "titlePaths": [
+          "name",
+          "tag_name"
+        ],
+        "urlTemplate": "{raw:html_url}",
+        "summaryPaths": [
+          "body"
+        ],
+        "summaryIsBody": true,
+        "publishedAtPath": "published_at",
+        "publishedAfter": "2000-01-01T00:00:00Z",
+        "externalIdPath": "id",
+        "requireBoolean": [
+          {
+            "path": "prerelease",
+            "equals": false
+          },
+          {
+            "path": "draft",
+            "equals": false
+          }
+        ],
+        "allowUrlPrefixes": [
+          "https://github.com/jax-ml/jax/releases/tag/"
+        ],
+        "publisherRole": "organization",
+        "publisherUrlPrefixes": [
+          "https://github.com/jax-ml/jax/releases/tag/"
+        ],
+        "publisherRequiresDiscovery": true,
+        "_aihot": {
+          "initialBackfillLimit": 1
+        }
+      }
+    },
+    {
+      "id": "gh-release-ms-swift",
+      "name": "modelscope/ms-swift 正式版",
+      "kind": "json_list",
+      "tier": "T1",
+      "interval_minutes": 240,
+      "tags": [
+        "扩展信源",
+        "开源发布"
+      ],
+      "config": {
+        "url": "https://api.github.com/repos/modelscope/ms-swift/releases?per_page=20",
+        "titlePrefix": "ms-swift",
+        "titlePaths": [
+          "name",
+          "tag_name"
+        ],
+        "urlTemplate": "{raw:html_url}",
+        "summaryPaths": [
+          "body"
+        ],
+        "summaryIsBody": true,
+        "publishedAtPath": "published_at",
+        "publishedAfter": "2000-01-01T00:00:00Z",
+        "externalIdPath": "id",
+        "requireBoolean": [
+          {
+            "path": "prerelease",
+            "equals": false
+          },
+          {
+            "path": "draft",
+            "equals": false
+          }
+        ],
+        "allowUrlPrefixes": [
+          "https://github.com/modelscope/ms-swift/releases/tag/"
+        ],
+        "publisherRole": "organization",
+        "publisherUrlPrefixes": [
+          "https://github.com/modelscope/ms-swift/releases/tag/"
+        ],
+        "publisherRequiresDiscovery": true,
+        "_aihot": {
+          "initialBackfillLimit": 1
+        }
+      }
+    }
+  ]
+}

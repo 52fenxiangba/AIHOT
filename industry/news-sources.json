@@ -1,0 +1,266 @@
+{
+  "sources": [
+    {
+      "id": "rss-36kr-articles",
+      "name": "36氪 · 文章",
+      "kind": "rss",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 60,
+      "config": {
+        "feedUrl": "https://www.36kr.com/feed-article",
+        "summaryIsBody": true,
+        "_aihot": {
+          "initialBackfillLimit": 2
+        }
+      }
+    },
+    {
+      "id": "json-hn-ai",
+      "name": "Hacker News · AI 讨论",
+      "kind": "json_list",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 60,
+      "config": {
+        "url": "https://hn.algolia.com/api/v1/search_by_date?tags=story&query=AI&hitsPerPage=30",
+        "itemsPath": "hits",
+        "titlePaths": [
+          "title"
+        ],
+        "externalIdPath": "objectID",
+        "urlTemplate": "https://news.ycombinator.com/item?id={objectID}",
+        "publishedAtPath": "created_at",
+        "_aihot": {
+          "initialBackfillLimit": 2
+        }
+      }
+    },
+    {
+      "id": "rss-arxiv-cl",
+      "name": "arXiv · 计算语言学预印本",
+      "kind": "rss",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 60,
+      "config": {
+        "feedUrl": "https://rss.arxiv.org/rss/cs.CL",
+        "_aihot": {
+          "initialBackfillLimit": 2
+        }
+      }
+    },
+    {
+      "id": "rss-geekpark",
+      "name": "极客公园",
+      "kind": "rss",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 60,
+      "config": {
+        "feedUrl": "https://www.geekpark.net/rss",
+        "_aihot": {
+          "initialBackfillLimit": 2
+        }
+      }
+    },
+    {
+      "id": "rss-producthunt-ai",
+      "name": "Product Hunt · 产品发布",
+      "kind": "rss",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 60,
+      "config": {
+        "feedUrl": "https://www.producthunt.com/feed?category=artificial-intelligence",
+        "_aihot": {
+          "initialBackfillLimit": 2
+        }
+      }
+    },
+    {
+      "id": "web-github-trending",
+      "name": "GitHub Trending · 每日热门仓库",
+      "kind": "web_list",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 60,
+      "config": {
+        "url": "https://github.com/trending",
+        "parseMode": "html",
+        "itemSelector": "article.Box-row",
+        "linkSelector": "h2 a",
+        "_aihot": {
+          "initialBackfillLimit": 2
+        }
+      }
+    },
+    {
+      "id": "rss-cnbc-tech",
+      "name": "CNBC · 科技",
+      "kind": "rss",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 60,
+      "config": {
+        "feedUrl": "https://www.cnbc.com/id/19854910/device/rss/rss.html",
+        "_aihot": {
+          "initialBackfillLimit": 2
+        }
+      }
+    },
+    {
+      "id": "web-fromgeek-ai",
+      "name": "极客网 · 人工智能",
+      "kind": "web_list",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 60,
+      "config": {
+        "url": "https://www.fromgeek.com/ai/",
+        "parseMode": "html",
+        "itemSelector": "h4 a[href^=\"/ai/\"][href$=\".html\"]",
+        "_aihot": {
+          "initialBackfillLimit": 2
+        }
+      }
+    },
+    {
+      "id": "web-deeplearning-batch",
+      "name": "DeepLearning.AI · The Batch",
+      "kind": "web_list",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 60,
+      "config": {
+        "url": "https://www.deeplearning.ai/the-batch/",
+        "parseMode": "html",
+        "itemSelector": "article",
+        "linkSelector": "a[href^=\"/the-batch/issue-\"]",
+        "titleSelector": "h2,h3",
+        "publishedAtSelector": "a[href^=\"/the-batch/tag/\"]",
+        "_aihot": {
+          "initialBackfillLimit": 2
+        }
+      }
+    },
+    {
+      "id": "web-anthropic-news",
+      "name": "Anthropic · 官方新闻",
+      "kind": "web_list",
+      "tier": "T1",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 60,
+      "config": {
+        "url": "https://www.anthropic.com/news",
+        "parseMode": "html",
+        "itemSelector": "a[class*=\"title-link\"][href^=\"/news/\"]",
+        "_aihot": {
+          "initialBackfillLimit": 2
+        }
+      }
+    },
+    {
+      "id": "rss-azure-ai-blog",
+      "name": "Microsoft Azure · AI 与机器学习",
+      "kind": "rss",
+      "tier": "T1",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 60,
+      "config": {
+        "feedUrl": "https://azure.microsoft.com/en-us/blog/category/ai-machine-learning/feed/",
+        "_aihot": {
+          "initialBackfillLimit": 2
+        }
+      }
+    },
+    {
+      "id": "rss-techinasia",
+      "name": "Tech in Asia · 亚洲科技",
+      "kind": "rss",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 60,
+      "config": {
+        "feedUrl": "https://www.techinasia.com/feed",
+        "_aihot": {
+          "initialBackfillLimit": 2
+        }
+      }
+    },
+    {
+      "id": "rss-mit-news-ai",
+      "name": "MIT News · 人工智能研究",
+      "kind": "rss",
+      "tier": "T1",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 60,
+      "config": {
+        "feedUrl": "https://news.mit.edu/rss/topic/artificial-intelligence2",
+        "_aihot": {
+          "initialBackfillLimit": 2
+        }
+      }
+    },
+    {
+      "id": "web-a16z-ai",
+      "name": "a16z · AI 专栏",
+      "kind": "web_list",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 60,
+      "config": {
+        "url": "https://a16z.com/ai/",
+        "parseMode": "html",
+        "itemSelector": "h4 a[href^=\"https://a16z.com/\"]",
+        "_aihot": {
+          "initialBackfillLimit": 2
+        }
+      }
+    },
+    {
+      "id": "rss-wsj-tech",
+      "name": "华尔街日报 · 科技",
+      "kind": "rss",
+      "tier": "T2",
+      "tags": [
+        "扩展信源"
+      ],
+      "interval_minutes": 60,
+      "config": {
+        "feedUrl": "https://feeds.content.dowjones.io/public/rss/RSSWSJD",
+        "_aihot": {
+          "initialBackfillLimit": 2
+        }
+      }
+    }
+  ]
+}

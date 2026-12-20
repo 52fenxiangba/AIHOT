@@ -1,0 +1,282 @@
+{
+  "sources": [
+    {
+      "id": "hf-releases-deepseek",
+      "name": "DeepSeek 模型仓库",
+      "kind": "json_list",
+      "tier": "T1",
+      "owner_entity_id": "deepseek",
+      "interval_minutes": 120,
+      "tags": [
+        "官方",
+        "模型发布"
+      ],
+      "config": {
+        "url": "https://huggingface.co/api/models?author=deepseek-ai&sort=createdAt&direction=-1&limit=30&expand=createdAt&expand=config&expand=safetensors&expand=private&expand=pipeline_tag",
+        "mode": "hf_models",
+        "externalIdPath": "_id",
+        "allowUrlPrefixes": [
+          "https://huggingface.co/deepseek-ai/"
+        ],
+        "publisherRole": "organization",
+        "publisherUrlPrefixes": [
+          "https://huggingface.co/deepseek-ai/"
+        ],
+        "publisherRequiresDiscovery": true,
+        "_aihot": {
+          "initialBackfillLimit": 3
+        }
+      }
+    },
+    {
+      "id": "hf-releases-qwen",
+      "name": "通义千问 模型仓库",
+      "kind": "json_list",
+      "tier": "T1",
+      "owner_entity_id": "qwen",
+      "interval_minutes": 120,
+      "tags": [
+        "官方",
+        "模型发布"
+      ],
+      "config": {
+        "url": "https://huggingface.co/api/models?author=Qwen&sort=createdAt&direction=-1&limit=30&expand=createdAt&expand=config&expand=safetensors&expand=private&expand=pipeline_tag",
+        "mode": "hf_models",
+        "externalIdPath": "_id",
+        "allowUrlPrefixes": [
+          "https://huggingface.co/Qwen/"
+        ],
+        "publisherRole": "organization",
+        "publisherUrlPrefixes": [
+          "https://huggingface.co/Qwen/"
+        ],
+        "publisherRequiresDiscovery": true,
+        "_aihot": {
+          "initialBackfillLimit": 3
+        }
+      }
+    },
+    {
+      "id": "hf-releases-glm",
+      "name": "智谱 GLM 模型仓库",
+      "kind": "json_list",
+      "tier": "T1",
+      "owner_entity_id": "zhipu",
+      "interval_minutes": 120,
+      "tags": [
+        "官方",
+        "模型发布"
+      ],
+      "config": {
+        "url": "https://huggingface.co/api/models?author=zai-org&sort=createdAt&direction=-1&limit=30&expand=createdAt&expand=config&expand=safetensors&expand=private&expand=pipeline_tag",
+        "mode": "hf_models",
+        "externalIdPath": "_id",
+        "allowUrlPrefixes": [
+          "https://huggingface.co/zai-org/"
+        ],
+        "publisherRole": "organization",
+        "publisherUrlPrefixes": [
+          "https://huggingface.co/zai-org/"
+        ],
+        "publisherRequiresDiscovery": true,
+        "_aihot": {
+          "initialBackfillLimit": 3
+        }
+      }
+    },
+    {
+      "id": "hf-releases-kimi",
+      "name": "月之暗面 Kimi 模型仓库",
+      "kind": "json_list",
+      "tier": "T1",
+      "owner_entity_id": "kimi",
+      "interval_minutes": 120,
+      "tags": [
+        "官方",
+        "模型发布"
+      ],
+      "config": {
+        "url": "https://huggingface.co/api/models?author=moonshotai&sort=createdAt&direction=-1&limit=30&expand=createdAt&expand=config&expand=safetensors&expand=private&expand=pipeline_tag",
+        "mode": "hf_models",
+        "externalIdPath": "_id",
+        "allowUrlPrefixes": [
+          "https://huggingface.co/moonshotai/"
+        ],
+        "publisherRole": "organization",
+        "publisherUrlPrefixes": [
+          "https://huggingface.co/moonshotai/"
+        ],
+        "publisherRequiresDiscovery": true,
+        "_aihot": {
+          "initialBackfillLimit": 3
+        }
+      }
+    },
+    {
+      "id": "hf-releases-minimax",
+      "name": "MiniMax 模型仓库",
+      "kind": "json_list",
+      "tier": "T1",
+      "owner_entity_id": "minimax",
+      "interval_minutes": 120,
+      "tags": [
+        "官方",
+        "模型发布"
+      ],
+      "config": {
+        "url": "https://huggingface.co/api/models?author=MiniMaxAI&sort=createdAt&direction=-1&limit=30&expand=createdAt&expand=config&expand=safetensors&expand=private&expand=pipeline_tag",
+        "mode": "hf_models",
+        "externalIdPath": "_id",
+        "allowUrlPrefixes": [
+          "https://huggingface.co/MiniMaxAI/"
+        ],
+        "publisherRole": "organization",
+        "publisherUrlPrefixes": [
+          "https://huggingface.co/MiniMaxAI/"
+        ],
+        "publisherRequiresDiscovery": true,
+        "_aihot": {
+          "initialBackfillLimit": 3
+        }
+      }
+    },
+    {
+      "id": "hf-releases-seed",
+      "name": "字节 Seed 模型仓库",
+      "kind": "json_list",
+      "tier": "T1",
+      "owner_entity_id": "doubao",
+      "interval_minutes": 120,
+      "tags": [
+        "官方",
+        "模型发布"
+      ],
+      "config": {
+        "url": "https://huggingface.co/api/models?author=ByteDance-Seed&sort=createdAt&direction=-1&limit=30&expand=createdAt&expand=config&expand=safetensors&expand=private&expand=pipeline_tag",
+        "mode": "hf_models",
+        "externalIdPath": "_id",
+        "allowUrlPrefixes": [
+          "https://huggingface.co/ByteDance-Seed/"
+        ],
+        "publisherRole": "organization",
+        "publisherUrlPrefixes": [
+          "https://huggingface.co/ByteDance-Seed/"
+        ],
+        "publisherRequiresDiscovery": true,
+        "_aihot": {
+          "initialBackfillLimit": 3
+        }
+      }
+    },
+    {
+      "id": "hf-releases-minicpm",
+      "name": "面壁智能 模型仓库",
+      "kind": "json_list",
+      "tier": "T1",
+      "owner_entity_id": null,
+      "interval_minutes": 120,
+      "tags": [
+        "官方",
+        "模型发布"
+      ],
+      "config": {
+        "url": "https://huggingface.co/api/models?author=openbmb&sort=createdAt&direction=-1&limit=30&expand=createdAt&expand=config&expand=safetensors&expand=private&expand=pipeline_tag",
+        "mode": "hf_models",
+        "externalIdPath": "_id",
+        "allowUrlPrefixes": [
+          "https://huggingface.co/openbmb/"
+        ],
+        "publisherRole": "organization",
+        "publisherUrlPrefixes": [
+          "https://huggingface.co/openbmb/"
+        ],
+        "publisherRequiresDiscovery": true,
+        "_aihot": {
+          "initialBackfillLimit": 3
+        }
+      }
+    },
+    {
+      "id": "hf-releases-stepfun",
+      "name": "阶跃星辰 模型仓库",
+      "kind": "json_list",
+      "tier": "T1",
+      "owner_entity_id": null,
+      "interval_minutes": 120,
+      "tags": [
+        "官方",
+        "模型发布"
+      ],
+      "config": {
+        "url": "https://huggingface.co/api/models?author=stepfun-ai&sort=createdAt&direction=-1&limit=30&expand=createdAt&expand=config&expand=safetensors&expand=private&expand=pipeline_tag",
+        "mode": "hf_models",
+        "externalIdPath": "_id",
+        "allowUrlPrefixes": [
+          "https://huggingface.co/stepfun-ai/"
+        ],
+        "publisherRole": "organization",
+        "publisherUrlPrefixes": [
+          "https://huggingface.co/stepfun-ai/"
+        ],
+        "publisherRequiresDiscovery": true,
+        "_aihot": {
+          "initialBackfillLimit": 3
+        }
+      }
+    },
+    {
+      "id": "hf-releases-hunyuan",
+      "name": "腾讯混元 模型仓库",
+      "kind": "json_list",
+      "tier": "T1",
+      "owner_entity_id": null,
+      "interval_minutes": 120,
+      "tags": [
+        "官方",
+        "模型发布"
+      ],
+      "config": {
+        "url": "https://huggingface.co/api/models?author=tencent&sort=createdAt&direction=-1&limit=30&expand=createdAt&expand=config&expand=safetensors&expand=private&expand=pipeline_tag&search=Hunyuan",
+        "mode": "hf_models",
+        "externalIdPath": "_id",
+        "allowUrlPrefixes": [
+          "https://huggingface.co/tencent/"
+        ],
+        "publisherRole": "organization",
+        "publisherUrlPrefixes": [
+          "https://huggingface.co/tencent/"
+        ],
+        "publisherRequiresDiscovery": true,
+        "_aihot": {
+          "initialBackfillLimit": 3
+        }
+      }
+    },
+    {
+      "id": "web-zhidx-ai",
+      "name": "智东西 · 人工智能",
+      "kind": "web_list",
+      "tier": "T2",
+      "interval_minutes": 60,
+      "tags": [
+        "媒体"
+      ],
+      "config": {
+        "url": "https://zhidx.com/p/category/人工智能",
+        "itemSelector": ".info-left-content",
+        "linkSelector": ".info-left-title a[href]",
+        "allowUrlPrefixes": [
+          "https://zhidx.com/p/"
+        ],
+        "detail": {
+          "publishedAtSelector": "span.time",
+          "publishedAtUtcOffset": "+08:00",
+          "maxFetches": 4
+        },
+        "_aihot": {
+          "initialBackfillLimit": 3
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,281 @@
+{
+  "source": "https://hot.foxnan.com/skills",
+  "importedAt": "2026-12-02",
+  "items": [
+    {
+      "slug": "aikuaixun",
+      "name": "AI快讯取数",
+      "kind": "skill",
+      "category": "search",
+      "homepage": "https://hot.foxnan.com/agent",
+      "openSource": true,
+      "aliases": [
+        "ai快讯",
+        "新闻",
+        "日报"
+      ],
+      "status": "active"
+    },
+    {
+      "slug": "anthropic-artifacts",
+      "name": "Artifacts Builder",
+      "kind": "skill",
+      "category": "create",
+      "homepage": "https://github.com/anthropics/skills",
+      "openSource": true,
+      "aliases": [
+        "artifacts",
+        "前端",
+        "claude"
+      ],
+      "status": "active"
+    },
+    {
+      "slug": "anthropic-canvas",
+      "name": "Canvas 设计",
+      "kind": "skill",
+      "category": "create",
+      "homepage": "https://github.com/anthropics/skills",
+      "openSource": true,
+      "aliases": [
+        "canvas",
+        "海报",
+        "设计"
+      ],
+      "status": "active"
+    },
+    {
+      "slug": "awesome-claude-code",
+      "name": "Claude Code 最佳实践",
+      "kind": "prompt",
+      "category": "code",
+      "homepage": "https://github.com/hesreallyhim/awesome-claude-code",
+      "openSource": true,
+      "aliases": [
+        "claude code",
+        "提示词",
+        "最佳实践"
+      ],
+      "status": "active"
+    },
+    {
+      "slug": "mcp-context7",
+      "name": "Context7 MCP",
+      "kind": "mcp",
+      "category": "code",
+      "homepage": "https://github.com/upstash/context7",
+      "openSource": true,
+      "aliases": [
+        "context7",
+        "文档",
+        "库"
+      ],
+      "status": "active"
+    },
+    {
+      "slug": "cursor-rules",
+      "name": "Cursor Rules 模板",
+      "kind": "prompt",
+      "category": "code",
+      "homepage": "https://github.com/PatrickJS/awesome-cursorrules",
+      "openSource": true,
+      "aliases": [
+        "cursor",
+        "规则",
+        "模板"
+      ],
+      "status": "active"
+    },
+    {
+      "slug": "anthropic-xlsx",
+      "name": "Excel 表格",
+      "kind": "skill",
+      "category": "data",
+      "homepage": "https://github.com/anthropics/skills",
+      "openSource": true,
+      "aliases": [
+        "xlsx",
+        "excel",
+        "表格"
+      ],
+      "status": "active"
+    },
+    {
+      "slug": "mcp-fetch",
+      "name": "Fetch MCP",
+      "kind": "mcp",
+      "category": "search",
+      "homepage": "https://github.com/modelcontextprotocol/servers",
+      "openSource": true,
+      "aliases": [
+        "fetch",
+        "网页",
+        "抓取"
+      ],
+      "status": "active"
+    },
+    {
+      "slug": "mcp-filesystem",
+      "name": "Filesystem MCP",
+      "kind": "mcp",
+      "category": "automation",
+      "homepage": "https://github.com/modelcontextprotocol/servers",
+      "openSource": true,
+      "aliases": [
+        "filesystem",
+        "文件",
+        "文件系统"
+      ],
+      "status": "active"
+    },
+    {
+      "slug": "mcp-github",
+      "name": "GitHub MCP",
+      "kind": "mcp",
+      "category": "code",
+      "homepage": "https://github.com/modelcontextprotocol/servers",
+      "openSource": true,
+      "aliases": [
+        "github",
+        "git",
+        "仓库"
+      ],
+      "status": "active"
+    },
+    {
+      "slug": "anthropic-pdf",
+      "name": "PDF 处理",
+      "kind": "skill",
+      "category": "office",
+      "homepage": "https://github.com/anthropics/skills",
+      "openSource": true,
+      "aliases": [
+        "pdf",
+        "文档"
+      ],
+      "status": "active"
+    },
+    {
+      "slug": "anthropic-pptx",
+      "name": "PPT 制作",
+      "kind": "skill",
+      "category": "office",
+      "homepage": "https://github.com/anthropics/skills",
+      "openSource": true,
+      "aliases": [
+        "pptx",
+        "ppt",
+        "演示"
+      ],
+      "status": "active"
+    },
+    {
+      "slug": "mcp-puppeteer",
+      "name": "Puppeteer MCP",
+      "kind": "mcp",
+      "category": "automation",
+      "homepage": "https://github.com/modelcontextprotocol/servers",
+      "openSource": true,
+      "aliases": [
+        "puppeteer",
+        "浏览器",
+        "网页"
+      ],
+      "status": "active"
+    },
+    {
+      "slug": "anthropic-skill-creator",
+      "name": "Skill 创建器",
+      "kind": "skill",
+      "category": "code",
+      "homepage": "https://github.com/anthropics/skills",
+      "openSource": true,
+      "aliases": [
+        "skill",
+        "创建"
+      ],
+      "status": "active"
+    },
+    {
+      "slug": "anthropic-docx",
+      "name": "Word 文档",
+      "kind": "skill",
+      "category": "office",
+      "homepage": "https://github.com/anthropics/skills",
+      "openSource": true,
+      "aliases": [
+        "docx",
+        "word",
+        "文档"
+      ],
+      "status": "active"
+    },
+    {
+      "slug": "mcp-brave-search",
+      "name": "Brave Search MCP",
+      "kind": "mcp",
+      "category": "search",
+      "homepage": "https://github.com/modelcontextprotocol/servers",
+      "openSource": true,
+      "aliases": [
+        "brave",
+        "搜索"
+      ],
+      "status": "active"
+    },
+    {
+      "slug": "mcp-everything",
+      "name": "Everything MCP",
+      "kind": "mcp",
+      "category": "search",
+      "homepage": "https://github.com/modelcontextprotocol/servers",
+      "openSource": true,
+      "aliases": [
+        "everything",
+        "搜索",
+        "文件"
+      ],
+      "status": "active"
+    },
+    {
+      "slug": "anthropic-mcp-builder",
+      "name": "MCP 服务构建",
+      "kind": "skill",
+      "category": "code",
+      "homepage": "https://github.com/anthropics/skills",
+      "openSource": true,
+      "aliases": [
+        "mcp",
+        "构建"
+      ],
+      "status": "active"
+    },
+    {
+      "slug": "mcp-memory",
+      "name": "Memory MCP",
+      "kind": "mcp",
+      "category": "automation",
+      "homepage": "https://github.com/modelcontextprotocol/servers",
+      "openSource": true,
+      "aliases": [
+        "memory",
+        "记忆"
+      ],
+      "status": "active"
+    },
+    {
+      "slug": "mcp-postgres",
+      "name": "Postgres MCP",
+      "kind": "mcp",
+      "category": "data",
+      "homepage": "https://github.com/modelcontextprotocol/servers",
+      "openSource": true,
+      "aliases": [
+        "postgres",
+        "数据库",
+        "sql"
+      ],
+      "status": "active"
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+import { redirect, useLoaderData } from "react-router";
+import { SITE } from "@aihot/site";
+import type { Route } from "./+types/home";
+import type { HomeRankings, TimelineResponse } from "@aihot/contracts/site";
+import { displayTagIn } from "@aihot/contracts/taxonomy";
+import { apiGet, cachedPage, loadOr404, pagePathname } from "../lib/api.server";
+import { homeSkills } from "../../../../modules/resources/web/resources.server.ts";
+import { RankingPanel } from "../features/feed/RankingPanel";
+import { Link } from "../lib/link";
+import { pageReuse } from "../lib/page-reuse";
+import { filterKeep, filterParams, hasFeedFilters, itemListLd, listPath, pageMeta, readFilters, siteLd } from "../lib/seo";
+import { hotInNav } from "../components/shell/nav";
+import type { Screen } from "../components/shell/screens";
+import { Timeline } from "../features/feed/Timeline";
+import { HotTopics } from "../features/feed/HotTopics";
+import { ActiveFilters, CategoryTabs, FeedBar, SearchField, TagClear } from "../features/feed/Filters";
+import { apiIn, L, localeOf, localizePath, translator, useLocale, useT } from "../lib/i18n";
+
+export const handle: Screen = { tab: "featured", name: L("精选", "Top Picks") };
+export { pageHeaders as headers } from "../lib/api.server";
+export const { clientLoader, shouldRevalidate } = pageReuse<typeof loader>();
+
+export async function loader({ request }: Route.LoaderArgs) {
+  const url = new URL(request.url);
+  const locale = localeOf(pagePathname(request));
+  const q = url.searchParams.get("q");
+  // Search lives on /all; keep the parameters so old links still land on results.
+  if (q && q.trim()) throw redirect(localizePath(`/all${url.search}`, locale));
+  const filters = readFilters(url.searchParams);
+  const upstream = new Headers();
+  const showRankings = locale === "zh" && !hasFeedFilters(filters);
+  const [data, rankings, skills] = await Promise.all([
+    loadOr404<TimelineResponse>(listPath(apiIn("/timeline", locale), filterParams(filters)), { responseHeaders: upstream, signal: request.signal }),
+    showRankings ? apiGet<HomeRankings>("/api/site/home-rankings", { signal: AbortSignal.any([request.signal, AbortSignal.timeout(2500)]) }).catch(() => null) : null,
+    showRankings ? homeSkills().catch(() => null) : null,
+  ]);
+  // A minute at most, here and on /all: new selections must not wait longer at the edge or in a browser.
+  return cachedPage(60, { data, filters, showRankings, rankings, skills }, upstream);
+}
+
+export function meta({ loaderData, location }: Route.MetaArgs) {
+  const locale = localeOf(location.pathname);
+  const t = translator(locale);
+  const path = listPath("/", loaderData ? filterParams(loaderData.filters) : {});
+  const titles = loaderData?.data.cards.map((c) => c.item.title) ?? [];
+  const jsonLd = path === "/" ? [...siteLd(locale), itemListLd("/", t("精选", "Top Picks"), titles, locale)] : undefined;
+  const tags = pageMeta({ locale, path, noindex: hasFeedFilters(loaderData?.filters), jsonLd });
+  // Webmaster platforms look for their verification tag on the (Chinese) home page only.
+  if (path !== "/" || locale === "en") return tags;
+  return [...tags, ...Object.entries(SITE.siteVerification).map(([name, content]) => ({ name, content }))];
+}
+
+export default function Home() {
+  const { data, filters, showRankings, rankings, skills } = useLoaderData<typeof loader>();
+  const t = useT();
+  const locale = useLocale();
+  const shownTag = filters.tag ? displayTagIn(filters.tag, locale) : null;
+  const side = showRankings ? rankings?.panel?.side : undefined;
+  const showSide = side && side.mode !== "隐藏";
+  const hasHot = hotInNav && !!data.hot?.length;
+  const grid = hasHot
+    ? "md:grid-cols-[minmax(0,3fr)_minmax(0,2fr)]" + (showSide ? " min-[1024px]:grid-cols-[minmax(0,2fr)_minmax(0,1fr)_minmax(0,1fr)]" : "")
+    : showSide ? "min-[1024px]:grid-cols-2" : "";
+  return (
+    <div className="pb-6">
+      {/* Phones: the bar (精选 | 全部, filter, search), the filter in use, today's hot topics, the feed. */}
+      <FeedBar base="/" category={filters.category} channel={filters.channel} />
+      <ActiveFilters base="/" category={filters.category} channel={filters.channel} tag={filters.tag} />
+      <div className="lg:flex lg:items-center lg:gap-1.5">
+        <h1 className="sr-only lg:not-sr-only lg:text-ui-heading-lg lg:font-semibold lg:leading-[1.3] lg:text-ink">
+          {shownTag ? `#${shownTag}` : t("精选", "Top Picks")}
+        </h1>
+        {filters.tag && <TagClear base="/" tag={filters.tag} />}
+      </div>
+      <div className="mb-5 mt-4 hidden items-center justify-between gap-4 lg:flex">
+        <CategoryTabs base="/" category={filters.category} channel={filters.channel} layoutId="home-cat-desk" className="min-w-0" />
+        <SearchField keep={filterKeep(filters)} />
+      </div>
+
+      <div className={showRankings ? `md:grid md:gap-4 ${grid}` : undefined}>
+        {data.hot && hotInNav && <HotTopics entries={data.hot} />}
+        {showRankings && <RankingPanel rankings={rankings} skills={skills} />}
+        {showSide && <section aria-label={side.title || side.mode} className="card mb-6 hidden min-w-0 px-4 py-3 min-[1024px]:block">
+          <div className="flex items-center justify-between gap-2">
+            <h2 className="break-words text-ui-body-sm font-semibold">{side.title || side.mode}</h2>
+            {side.mode === "讨论区" && <Link to="/community" className="text-ui-caption-lg text-accent hover:underline">进入讨论区 →</Link>}
+          </div>
+          {rankings?.sideRows?.length ? <ol className="mt-2 divide-y divide-line-soft">
+            {rankings.sideRows.map(row => <li key={row.articleId} className="py-1.5 text-ui-label">
+              <Link className="line-clamp-2 break-words hover:text-accent" to={row.href ?? "/items/" + encodeURIComponent(row.articleId)}
+                aria-label={side.mode === "高产信源" ? row.title + " · 阅读最新精选" : undefined}>{row.title}</Link>
+              <span className="text-ui-caption text-ink-3">{row.note}</span>
+            </li>)}
+          </ol> : <p className="py-3 text-ui-caption text-ink-3">{side.mode === "今日精选" ? "今天还没有精选报道" : side.mode === "讨论区" ? "暂无讨论，去发第一条帖" : "近七天暂无精选信源"}</p>}
+        </section>}
+      </div>
+
+      <Timeline initial={data} filters={data.filters} />
+    </div>
+  );
+}

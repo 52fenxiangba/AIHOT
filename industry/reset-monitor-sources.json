@@ -1,0 +1,82 @@
+{
+  "sources": [
+    {
+      "id": "x-reset-thsottiaux",
+      "name": "重置监控：Codex · Tibo (@thsottiaux)",
+      "kind": "x_search",
+      "tier": "T2",
+      "participation_mode": "isolated",
+      "tags": ["重置监控"],
+      "interval_minutes": 30,
+      "config": {
+        "query": "from:thsottiaux",
+        "searchType": "Latest"
+      }
+    },
+    {
+      "id": "x-reset-ajambrosino",
+      "name": "重置监控：Codex · Andrew (@ajambrosino)",
+      "kind": "x_search",
+      "tier": "T2",
+      "participation_mode": "isolated",
+      "tags": ["重置监控"],
+      "interval_minutes": 30,
+      "config": {
+        "query": "from:ajambrosino",
+        "searchType": "Latest"
+      }
+    },
+    {
+      "id": "x-reset-mohansolo",
+      "name": "重置监控：Antigravity · Varun (@_mohansolo)",
+      "kind": "x_search",
+      "tier": "T2",
+      "participation_mode": "isolated",
+      "tags": ["重置监控"],
+      "interval_minutes": 30,
+      "config": {
+        "query": "from:_mohansolo",
+        "searchType": "Latest"
+      }
+    },
+    {
+      "id": "x-reset-claudedevs",
+      "name": "重置监控：Claude · ClaudeDevs (@claudedevs)",
+      "kind": "x_search",
+      "tier": "T2",
+      "participation_mode": "isolated",
+      "tags": ["重置监控"],
+      "interval_minutes": 30,
+      "config": {
+        "query": "from:claudedevs",
+        "searchType": "Latest"
+      }
+    },
+    {
+      "id": "x-reset-lydiahallie",
+      "name": "重置监控：Claude · Lydia (@lydiahallie)",
+      "kind": "x_search",
+      "tier": "T2",
+      "participation_mode": "isolated",
+      "tags": ["重置监控"],
+      "interval_minutes": 30,
+      "config": {
+        "query": "from:lydiahallie",
+        "searchType": "Latest"
+      }
+    },
+    {
+      "id": "x-reset-grok-bot",
+      "name": "重置监控：Grok Bot (@bot)",
+      "kind": "x_search",
+      "tier": "T2",
+      "participation_mode": "isolated",
+      "tags": ["重置监控"],
+      "interval_minutes": 30,
+      "config": {
+        "query": "from:bot",
+        "searchType": "Latest"
+      }
+    }
+  ]
+}
